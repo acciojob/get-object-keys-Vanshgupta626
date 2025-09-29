@@ -1,8 +1,9 @@
-const student = {
-	name = "vansh",
-};
-function getKeys(obj) {
-	return Object.keys(obj);
-	
-}
 console.log(getKeys(student));
+
+const person = {
+	name = "vansh",
+	age = 23,
+	city = "noida"
+	
+};
+	console.log(getKeys(person));
